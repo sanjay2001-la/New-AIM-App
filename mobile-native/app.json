@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "AIM",
+    "slug": "aim",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "yourapp",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.analyticsindiamag.app",
+      "buildNumber": "360",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.analyticsindiamag",
+      "versionCode": 3409,
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "072fbe09-3153-4470-8c24-77cea7030fd9"
+      }
+    },
+    "owner": "analytics-india-magzine"
+  }
+}
