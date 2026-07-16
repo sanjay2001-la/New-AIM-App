@@ -1,0 +1,21 @@
+{
+  "cli": {
+    "version": ">= 21.0.1",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "production": {
+      "node": "18.18.0",
+      "autoIncrement": true,
+      "env": {
+        "EXPO_USE_LEGACY_PACKAGE_MANAGER": "1"
+      }
+    },
+    "preview": {
+      "distribution": "internal"
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

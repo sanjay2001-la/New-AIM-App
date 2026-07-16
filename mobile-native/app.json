@@ -4,9 +4,13 @@
     "slug": "aim",
     "version": "1.0.1",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "scheme": "yourapp",
+    "scheme": "aim",
     "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/icon1x.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
     "ios": {
       "bundleIdentifier": "com.analyticsindiamag.app",
       "buildNumber": "360",
@@ -14,12 +18,23 @@
     },
     "android": {
       "package": "com.analyticsindiamag",
-      "versionCode": 3409,
+      "versionCode": 3420,
       "permissions": [
         "INTERNET"
       ]
     },
-    "plugins": [],
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 35,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "35.0.0"
+          }
+        }
+      ]
+    ],
     "extra": {
       "eas": {
         "projectId": "072fbe09-3153-4470-8c24-77cea7030fd9"

@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "1491a4c9-9bd9-4c57-a258-553f744dadfc"
+      }
+    },
+    "android": {
+      "package": "com.analyticsindiamag"
+    }
+  }
+}
