@@ -13,8 +13,11 @@
     },
     "ios": {
       "bundleIdentifier": "com.analyticsindiamag.app",
-      "buildNumber": "360",
-      "supportsTablet": true
+      "buildNumber": "361",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.analyticsindiamag",
