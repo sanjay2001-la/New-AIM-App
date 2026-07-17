@@ -9,6 +9,9 @@
       "autoIncrement": true,
       "env": {
         "EXPO_USE_LEGACY_PACKAGE_MANAGER": "1"
+      },
+      "ios": {
+        "image": "latest"
       }
     },
     "preview": {
