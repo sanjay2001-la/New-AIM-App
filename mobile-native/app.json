@@ -13,7 +13,7 @@
     },
     "ios": {
       "bundleIdentifier": "com.analyticsindiamag.app",
-      "buildNumber": "361",
+      "buildNumber": "362",
       "supportsTablet": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
@@ -27,6 +27,7 @@
       ]
     },
     "plugins": [
+      "./plugins/withFmtConstevalFix.js",
       [
         "expo-build-properties",
         {
