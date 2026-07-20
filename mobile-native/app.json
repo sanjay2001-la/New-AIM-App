@@ -2,7 +2,7 @@
   "expo": {
     "name": "AIM",
     "slug": "aim",
-    "version": "1.0.1",
+    "version": "2.2.2",
     "orientation": "portrait",
     "scheme": "aim",
     "userInterfaceStyle": "automatic",
@@ -13,7 +13,6 @@
     },
     "ios": {
       "bundleIdentifier": "com.analyticsindiamag.app",
-      "buildNumber": "362",
       "supportsTablet": true,
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false

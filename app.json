@@ -7,6 +7,9 @@
     },
     "android": {
       "package": "com.analyticsindiamag"
+    },
+    "ios": {
+      "bundleIdentifier": "com.analyticsindiamag"
     }
   }
 }
