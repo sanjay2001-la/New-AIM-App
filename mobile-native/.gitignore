@@ -1,8 +1,27 @@
+# dependencies
 node_modules/
+
+# expo
 .expo/
 dist/
 web-build/
-*.log
-.DS_Store
-ios/
 android/
+
+# logs
+*.log
+
+# mac
+.DS_Store
+
+# build artifacts
+ios/build/
+android/build/
+
+# pods (generated)
+ios/Pods/
+android/.gradle/
+
+# Xcode user data
+ios/*.xcworkspace*
+ios/*.xcuserstate
+ios/*.xcuserdata
